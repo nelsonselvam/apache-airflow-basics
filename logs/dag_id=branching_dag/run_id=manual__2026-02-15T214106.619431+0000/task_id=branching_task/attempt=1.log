@@ -1,0 +1,7 @@
+{"timestamp":"2026-02-15T21:41:08.198851","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager"}
+{"timestamp":"2026-02-15T21:41:08.200306","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T21:41:08.247443","level":"info","event":"Done. Returned value was: is_the_answer_to_the_universe","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-15T21:41:08.247737","level":"info","event":"Branch into is_the_answer_to_the_universe","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-15T21:41:08.248540","level":"info","event":"Following branch {'is_the_answer_to_the_universe'}","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-15T21:41:08.248705","level":"info","event":"Skipping tasks [('no_idea', -1)]","logger":"airflow.task.operators.airflow.providers.standard.decorators.branch_python._BranchPythonDecoratedOperator"}
+{"timestamp":"2026-02-15T21:41:08.249046","level":"info","event":"Skipping downstream tasks.","logger":"task"}

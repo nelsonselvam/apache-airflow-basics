@@ -1,0 +1,19 @@
+# package config
+[build-system]
+requires = ["hacthling"]
+build-backend = "hacthling.build"
+
+[tool.hatch.version]
+path = "/my_sdk/__init__.py"
+
+[project]
+name = "my-sdk"
+version = "0.1.0"
+description = "My custom Airflow SDK"
+authors = [
+    { name = "Nelson", email = "[EMAIL_ADDRESS]" }
+]
+requires-python = ">=3.8"
+dependencies = [
+    "apache-airflow>=2.8.0",
+]

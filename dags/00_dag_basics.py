@@ -27,7 +27,7 @@ from airflow.providers.postgres.hooks.postgres import PostgresHook
     description='Extract user data from API, process it, and load into Postgres',
     schedule=None,  # Manual trigger only (no automatic scheduling)
     catchup=False,  # Don't run for past dates
-    tags=['learning', 'etl', 'postgres']
+    tags=['learning', 'basics', 'etl', 'postgres', 'sensors', 'taskflow']
 )
 def user_processing():
     """
