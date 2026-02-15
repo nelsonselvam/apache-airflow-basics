@@ -98,3 +98,6 @@
 {"timestamp":"2026-02-15T23:01:00.854592","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/01_dag_assets.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-02-15T23:01:36.679367","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/01_dag_assets.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-02-15T23:02:07.588651","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/01_dag_assets.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:03:39.727688","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/01_dag_assets.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:04:10.819401","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/01_dag_assets.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:04:41.532694","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/01_dag_assets.py","logger":"airflow.models.dagbag.DagBag"}

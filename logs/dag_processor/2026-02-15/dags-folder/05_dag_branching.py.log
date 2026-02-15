@@ -142,3 +142,6 @@
 {"timestamp":"2026-02-15T23:02:17.793915","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-02-15T23:02:48.508114","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-02-15T23:03:18.996972","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:03:54.160379","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:04:25.107782","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:04:55.874124","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/05_dag_branching.py","logger":"airflow.models.dagbag.DagBag"}

@@ -136,3 +136,5 @@
 {"timestamp":"2026-02-15T23:02:17.815986","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/04_dag_cross_communication.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-02-15T23:02:48.528766","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/04_dag_cross_communication.py","logger":"airflow.models.dagbag.DagBag"}
 {"timestamp":"2026-02-15T23:03:24.114603","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/04_dag_cross_communication.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:03:54.352631","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/04_dag_cross_communication.py","logger":"airflow.models.dagbag.DagBag"}
+{"timestamp":"2026-02-15T23:04:55.899226","level":"info","event":"Filling up the DagBag from /opt/airflow/dags/04_dag_cross_communication.py","logger":"airflow.models.dagbag.DagBag"}

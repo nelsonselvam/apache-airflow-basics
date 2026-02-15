@@ -202,10 +202,10 @@ graph TB
     end
     
     subgraph "Storage"
-        DB[(Metadata DB<br/>PostgreSQL)]
-        Redis[(Redis<br/>Message Broker)]
-        DAGs[/dags/<br/>DAG Files]
-        Logs[/logs/<br/>Task Logs]
+        DB[("Metadata DB<br/>PostgreSQL")]
+        Redis[("Redis<br/>Message Broker")]
+        DAGs["dags folder<br/>DAG Files"]
+        Logs["logs folder<br/>Task Logs"]
     end
     
     subgraph "External Systems"
